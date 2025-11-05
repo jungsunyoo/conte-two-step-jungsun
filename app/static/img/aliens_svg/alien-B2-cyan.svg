@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346.9 392.21">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #28a0dc;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #000;
+        stroke-linejoin: bevel;
+        stroke-width: 4.32px;
+      }
+
+      .cls-4 {
+        fill: #78c2e9;
+      }
+
+      .cls-5 {
+        fill: #2b94d7;
+      }
+    </style>
+  </defs>
+  <g id="layer5">
+    <path id="path2758" class="cls-4" d="M68.19,304.72c-120.76,112.52-70.18,89.99,65.99,74.84l-65.99-74.84Z"/>
+    <path id="path2758-6" class="cls-4" d="M278.71,299.91c120.76,112.52,70.18,89.99-65.99,74.84l65.99-74.84Z"/>
+    <ellipse id="path2750" class="cls-1" cx="165.37" cy="248.17" rx="153.1" ry="132.28"/>
+    <path id="path2756" class="cls-1" d="M307.47,232.33c-19.72,40.38-261.47,60.55-287.28,23.33C-5.61,218.44,97.67,3.69,143.68.05c46.01-3.64,183.52,191.9,163.79,232.28h0Z"/>
+    <ellipse id="path2063-8-4-9-2" class="cls-5" cx="101.74" cy="243.75" rx="58.84" ry="56.83"/>
+    <ellipse id="path2063-8-4-9" class="cls-2" cx="101.21" cy="243.75" rx="49.18" ry="45.13"/>
+    <ellipse id="path2063-9-9-1-2" cx="101.47" cy="242.74" rx="37.97" ry="34.9"/>
+    <ellipse id="path2063-9-9-1-2-8" class="cls-2" cx="76.87" cy="225.97" rx="10.53" ry="10.64"/>
+    <ellipse id="path2063-8-4-9-2-8" class="cls-5" cx="229.33" cy="239.27" rx="58.84" ry="56.83"/>
+    <ellipse id="path2063-8-4-9-6" class="cls-2" cx="228.8" cy="239.27" rx="49.18" ry="45.13"/>
+    <path id="path2816" class="cls-3" d="M127.62,311.24c23.61,20.7,48.75,33.5,78.31,0"/>
+    <ellipse id="path2063-9-9-1-2-1" cx="229.88" cy="238.25" rx="37.97" ry="34.9"/>
+    <ellipse id="path2063-9-9-1-2-8-8" class="cls-2" cx="205.29" cy="221.49" rx="10.53" ry="10.64"/>
+  </g>
+</svg>

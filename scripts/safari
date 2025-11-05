@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+
+URL=$(./scripts/demo)
+./scripts/open_private_browsing_safari $URL

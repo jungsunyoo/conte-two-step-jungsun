@@ -1,0 +1,17 @@
+#!/bin/bash
+set -euo pipefail
+
+JSPATH=app/static/js
+
+node_modules/.bin/esbuild $JSPATH/src/nivturk-plugins.tsx --target=es2016 --outfile=$JSPATH/dist/nivturk-plugins.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-survey-demo.js --target=es2016 --outfile=$JSPATH/dist/jspsych-survey-demo.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-survey-debrief.js --target=es2016 --outfile=$JSPATH/dist/jspsych-survey-debrief.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-alien-practice.tsx --target=es2016 --outfile=$JSPATH/dist/jspsych-alien-practice.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-two-step-comprehension.tsx --target=es2016 --outfile=$JSPATH/dist/jspsych-two-step-comprehension.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-two-step-instructions.tsx --target=es2016 --outfile=$JSPATH/dist/jspsych-two-step-instructions.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-two-step-trial.tsx --target=es2016 --outfile=$JSPATH/dist/jspsych-two-step-trial.js
+node_modules/.bin/esbuild $JSPATH/src/two-step-experiment.js --target=es2016 --outfile=$JSPATH/dist/two-step-experiment.js
+node_modules/.bin/esbuild $JSPATH/src/two-step-instructions.js --target=es2016 --outfile=$JSPATH/dist/two-step-instructions.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-screen-check.js --target=es2016 --outfile=$JSPATH/dist/jspsych-screen-check.js
+node_modules/.bin/esbuild $JSPATH/src/jspsych-survey-template.js --target=es2016 --outfile=$JSPATH/dist/jspsych-survey-template.js
+node_modules/.bin/esbuild $JSPATH/src/mental-health-alert.js --target=es2016 --outfile=$JSPATH/dist/mental-health-alert.js

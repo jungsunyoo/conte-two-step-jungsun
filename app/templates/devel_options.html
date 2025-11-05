@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Development Options</title>
+  <script>
+    // function toggleInstructionsVisibility() {
+    // const mode = document.getElementById('mode').value;
+    // const instructionsSection = document.getElementById('instructions-section');
+    // instructionsSection.style.display = (mode === 'full') ? 'block' : 'none';
+    // const taskSection = document.getElementById('task-section');
+    // taskSection.style.display = (mode === 'full') ? 'block' : 'none';
+
+    // // Also reset the nested options if not showing
+    // if (mode !== 'full') {
+    //   document.getElementById('instructions').checked = false;
+    //   toggleSubInstructions();  // Hide sub-options too
+    // }
+    // }
+
+    // function toggleSubInstructions() {
+    // const showSubOptions = document.getElementById('instructions').checked;
+    // document.getElementById('instr-options').style.display = showSubOptions ? 'block' : 'none';
+    // }
+
+    // window.onload = toggleInstructionsVisibility;
+  </script>
+</head>
+<body>
+  <h1>Development Experiment Launch</h1>
+  <form method="POST">
+    <label>
+      <input type="checkbox" name="fullscreen"> Fullscreen
+    </label>
+    <br><br>
+
+    <label for="mode">Experiment Mode:</label>
+    <select name="mode" id="mode">
+      <option value="full">Full Experiment</option>
+      <!-- <option value="demo1">Demo Part 1</option> -->
+      <option value="demo2_yes">Demo Part B1 (show transitions)</option>
+      <option value="demo2_no">Demo Part B1 (don't show transitions)</option>
+    </select>
+    <br><br>
+
+    <div id="instructions-section">
+      <label>
+        <!-- <input type="checkbox" name="instructions" id="instructions" onchange="toggleSubInstructions()"> Include Instructions -->
+        <input type="checkbox" name="instructions" id="instructions"> Include Instructions
+      </label>
+
+      <div id="instr-options" style="display:visible; margin-left: 20px;">
+        <label>
+          <input type="checkbox" name="quizzes"> Quizzes
+        </label><br>
+        <label>
+          <input type="checkbox" name="demos"> Demos
+        </label>
+      </div>
+    </div>
+    <div id="task-section" style="display:visible">
+      <label>
+        <input type="checkbox" name="block_1"> Block A1
+      </label><br>
+      <label>
+        <input type="checkbox" name="block_2"> Block B1
+      </label><br>
+      <label>
+        <input type="checkbox" name="block_3"> Block A2
+      </label><br>
+      <label>
+        <input type="checkbox" name="block_4"> Block B2
+      </label><br>
+    </div>
+    <br>
+    <button type="submit">Launch Experiment</button>
+  </form>
+</body>
+</html>

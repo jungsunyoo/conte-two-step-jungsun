@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+
+if [[ ! -f .prolific_pid ]]; then
+    echo 0 > .prolific_pid
+fi
+PROLIFIC_PID=$((1 + $(<.prolific_pid)))
+echo $PROLIFIC_PID > .prolific_pid
+URL="http://127.0.0.1:9100/?PROLIFIC_PID=$PROLIFIC_PID"
+echo $URL

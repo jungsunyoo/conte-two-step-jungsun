@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+
+URL=$(./scripts/demo)
+/Applications/Firefox.app/Contents/MacOS/firefox --private-window $URL
