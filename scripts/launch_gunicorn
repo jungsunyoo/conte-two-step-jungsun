@@ -1,4 +1,13 @@
 #!/bin/bash
 set -euo pipefail
 
-gunicorn -b 0.0.0.0:9001 --timeout 300 -w 8 app:app
+# Resolve repo root relative to this script
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+# Activate virtualenv if present
+if [[ -f "$REPO_ROOT/venv/bin/activate" ]]; then
+	# shellcheck source=/dev/null
+	source "$REPO_ROOT/venv/bin/activate"
+fi
+
+exec gunicorn -b 0.0.0.0:9001 --timeout 300 -w 8 app:app
